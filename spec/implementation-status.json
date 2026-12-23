@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-23",
+  "version": "0.2.0",
+  "version_code": 4,
+  "app_name": "Кварта",
+  "package": "ru.nikonov.klyuch",
+  "mode": "autonomous / local SQLite",
+  "server_deferred_by_user": true,
+  "practices_credited": true,
+  "external_listings": 2759,
+  "labelled_demo_listings": 1,
+  "snapshot_date": "2026-12-02",
+  "catalog_is_exhaustive": false,
+  "apk": "kvarta-0.2.0-offline.apk",
+  "apk_bytes": 343238,
+  "apk_sha256": "906d5fe1b404e04dc3de25f2fadf79da124c81a7561ea81c2835ab9eba565d6d",
+  "build": "assembleDebug, assembleDebugAndroidTest, lintDebug successful",
+  "lint": {
+    "errors": 0,
+    "warnings": 5
+  },
+  "host_schema_checks": 9,
+  "catalog_check": "PASS",
+  "android_instrumentation": "NOT RUN",
+  "manual_ui_review": "NOT PERFORMED",
+  "native_reason": "Emulator failed to boot; no connected physical device. No virtualization settings changed.",
+  "thesis": "45-page review draft and supporting kit",
+  "ai_assistance": "GPT-6 / Codex disclosed in thesis"
+}
